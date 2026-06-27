@@ -1,0 +1,18 @@
+{
+  "name": "The Water Boyz Show: Atlanta Cup",
+  "short_name": "Atlanta Cup",
+  "description": "Vote on the active matchups and track the bracket for The Water Boyz Show Atlanta Cup tournament.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F2E9",
+  "theme_color": "#C8102E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/src/assets/images/waterboyz_badge_logo_1782512023396.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "The Water Boyz Show: Atlanta Cup",
+  "description": "Progressive Web App (PWA) for voting on active matchups and viewing the tournament bracket for The Water Boyz Show Atlanta Cup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
